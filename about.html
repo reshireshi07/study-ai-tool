@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - AI Study Assistant</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: linear-gradient(135deg, #ff9966, #ff5e62); color:white; }
+    nav { background: rgba(0,0,0,0.3); padding:15px; display:flex; justify-content:space-between; align-items:center; }
+    nav .logo { font-size:22px; font-weight:bold; }
+    nav ul { list-style:none; display:flex; gap:20px; margin:0; padding:0; }
+    nav ul li a { text-decoration:none; color:white; font-weight:bold; transition:0.3s; }
+    nav ul li a:hover { color:#ffd700; }
+    .content { padding:50px; max-width:800px; margin:auto; }
+    h1 { font-size:36px; margin-bottom:20px; text-align:center; color:#ffd700; }
+    .cards { display:flex; justify-content:center; gap:30px; margin-top:40px; flex-wrap:wrap; }
+    .card { background: rgba(255,255,255,0.1); padding:20px; border-radius:12px; width:280px; box-shadow:0 8px 20px rgba(0,0,0,0.2); transition:0.3s; }
+    .card:hover { transform:translateY(-5px); background: rgba(255,255,255,0.2); }
+    .card h3 { color:#ffd700; margin-top:0; }
+    footer { text-align:center; padding:20px; background: rgba(0,0,0,0.2); margin-top:40px; }
+  </style>
+</head>
+<body>
+
+<script>
+  if(sessionStorage.getItem("loggedIn") !== "true"){
+    window.location.href = "index.html";
+  }
+</script>
+
+<nav>
+  <div class="logo">AI Study Assistant</div>
+  <ul>
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="#" onclick="logout()">Logout</a></li>
+  </ul>
+</nav>
+
+<div class="content">
+  <h1>About Our Project 📚</h1>
+  <p>The AI Study Assistant is designed to help primary students learn Math, Science, and English in a fun and interactive way. It also supports teachers and parents in tracking progress.</p>
+
+  <div class="cards">
+    <div class="card">
+      <h3>👩‍🎓 For Students</h3>
+      <p>Chatbot for explanations, quizzes to test knowledge, and gamification for motivation.</p>
+    </div>
+    <div class="card">
+      <h3>👨‍🏫 For Teachers</h3>
+      <p>Upload quizzes, manage content, and review student performance easily.</p>
+    </div>
+    <div class="card">
+      <h3>👨‍👩‍👧 For Parents</h3>
+      <p>Track your child’s learning progress with reports and insights.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2025 AI Study Assistant | Designed for Goon International College
+</footer>
+
+<script>
+function logout(){
+  sessionStorage.clear();
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
